@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="styles icon" href="../media/PetLogoBlanco.webp">
+  <link rel="stylesheet" href="../css/style.css">
+  <title>Pet Shop - Aves</title>
+  <style>
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+    
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .product-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    
+    .product-info {
+      padding: 15px;
+    }
+    
+    .product-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #333;
+    }
+    
+    .product-description {
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+    
+    .product-price {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #eb8e00;
+      margin-bottom: 12px;
+    }
+    
+    .product-btn {
+      background: #eb8e00;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 600;
+      width: 100%;
+      transition: background 0.3s ease;
+    }
+    
+    .product-btn:hover {
+      background: #cc7600;
+    }
+    
+    .back-nav {
+      text-align: center;
+      margin: 20px 0;
+    }
+    
+    .back-btn {
+      background: #ffc85c;
+      color: #000;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+    
+    .back-btn:hover {
+      background: #eb8e00;
+      color: white;
+    }
+    
+    .page-title {
+      text-align: center;
+      margin: 30px 0;
+      font-size: 2.5rem;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-content">
+      <a href="../index.html"> <img class="logox" src="../media/PetLogo.webp" alt="Pet Shop" /></a>
+    </div>
+    <img class="collar" src="../media/collar.png" />
+  </header>
+
+  <nav>
+    <a href="../categoria.html">Ver Todo</a>
+    <a href="oferts.html">Ofertas</a>
+    <a href="dogs.html">Perros</a>
+    <a href="cats.html">Gatos</a>
+    <a href="aves.html" class="active">Aves</a>
+    <a href="fish.html">Peces</a>
+  </nav>
+
+  <div class="back-nav">
+    <a href="../categoria.html" class="back-btn">← Volver a Categorías</a>
+  </div>
+
+  <h1 class="page-title">🦜 AVES</h1>
+
+  <section class="products-grid">
+    
+    <div class="product-card">
+      <img src="../media/bird-cage.jpg" alt="Jaula para aves" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Jaula Espaciosa</h3>
+        <p class="product-description">Jaula amplia con barras horizontales y accesorios incluidos</p>
+        <div class="product-price">$95.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/bird-food.jpg" alt="Comida para aves" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Mezcla de Semillas</h3>
+        <p class="product-description">Mezcla nutritiva de semillas y frutas deshidratadas</p>
+        <div class="product-price">$22.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/bird-perch.jpg" alt="Perchas para aves" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Perchas Naturales</h3>
+        <p class="product-description">Set de perchas de madera natural de diferentes grosores</p>
+        <div class="product-price">$18.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/bird-toys.jpg" alt="Juguetes para aves" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Juguetes Coloridos</h3>
+        <p class="product-description">Set de juguetes con campanillas y espejos</p>
+        <div class="product-price">$25.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/bird-feeder.jpg" alt="Comedero para aves" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Comedero Automático</h3>
+        <p class="product-description">Dispensador de comida con sistema anti-derrame</p>
+        <div class="product-price">$32.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/bird-vitamins.jpg" alt="Vitaminas para aves" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Vitaminas Aves</h3>
+        <p class="product-description">Suplemento vitamínico líquido para agua</p>
+        <div class="product-price">$16.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-seccion">
+        <h3>Pet Shop - Aves</h3>
+        <p>Todo para que tus aves vuelen felices</p>
+      </div>
+      <div class="footer-seccion">
+        <h4>Contacto</h4>
+        <ul>
+          <li class="ins">
+            <a href="https://www.instagram.com/angelpj007/" target="_blank">
+              <img src="../media/instagram.png" width="20px"> Instagram
+            </a>
+          </li>
+          <li>📞809-575-3854</li>
+          <li>✉️ ejemplo@gmail.com</li>
+          <li class="ins">
+            <a href="https://maps.app.goo.gl/syGxfdKwZaqkD4sG6" target="_blank">
+              📍Eje: Ubication
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-seccion">
+        <h4>Horario</h4>
+        <ul>
+          <li>Lunes a Viernes:</li>
+          <li><strong>Abiertos de 8:00 AM a 7:00 PM para servirles siempre.</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; Pet Shop. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

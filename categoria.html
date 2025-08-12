@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="styles icon" href="media/PetLogoBlanco.webp">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Pet Shop - Categorías</title>
+</head>
+
+<body>
+  <header>
+    <a href="index.html"> <img class="logox" src="media/PetLogo.webp" alt="Pet Shop" /></a>
+    <img class="collar" src="media/collar.png" />
+  </header>
+
+  <nav>
+    <a href="#" class="active">Ver Todo</a>
+    <a href="OPCIONES/oferts.html">Ofertas</a>
+    <a href="OPCIONES/dogs.html">Perros</a>
+    <a href="OPCIONES/cats.html">Gatos</a>
+    <a href="OPCIONES/aves.html">Aves</a>
+    <a href="OPCIONES/fish.html">Peces</a>
+  </nav>
+
+  <section class="banner">
+    <img src="media/Banner.jpg" />
+    <img src="media/Banner2.jpg"/>
+    <img src="media/Banner3.webp" />
+    <img src="media/Banner4.jpg" />
+    <div class="banner-text" onclick="window.location.href='categoria.html'">Bienvenido a nuestra tienda de mascotas<br />
+      <button style="margin-top:8px; cursor:pointer; border:none; background:#eb8e00; color:#fff; padding:6px 12px; border-radius:6px;">Vertodo</button>
+    </div>
+  </section>
+
+  <section class="categories">
+
+    <div class="category-card" style="background-image: url('media/ofert.jpg')">
+      <div class="overlay"></div>
+      <span>OFERTAS</span>
+      <button class="btn-buy" onclick="navigateTo('OPCIONES/oferts.html')">Mas Info</button>
+    </div>
+
+    <div class="category-card" style="background-image: url('media/dog.avif')">
+      <div class="overlay"></div>
+      <span>PERROS</span>
+      <button class="btn-buy" onclick="navigateTo('OPCIONES/dogs.html')">Mas Info</button>
+    </div>
+
+    <div class="category-card" style="background-image: url('media/cat.jpg')" >
+      <div class="overlay"></div>
+      <span>GATOS</span>
+      <button class="btn-buy" onclick="navigateTo('OPCIONES/cats.html')">Mas Info</button>
+    </div>
+
+    <div class="category-card" style="background-image: url('media/birds.jpg')">
+      <div class="overlay"></div>
+      <span>AVES</span>
+      <button class="btn-buy" onclick="navigateTo('OPCIONES/aves.html')">Mas Info</button>
+    </div>
+
+    <div class="category-card" style="background-image: url('media/fish.jpg')">
+      <div class="overlay"></div>
+      <span>PECES</span>
+      <button class="btn-buy" onclick="navigateTo('OPCIONES/fish.html')">Mas Info</button>
+    </div>
+
+  </section>
+
+  <!--pie de pagina-->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-seccion">
+        <h3>Pet Shop</h3>
+        <p>Esta es tu tienda de mascotas de confianza</p>
+      </div>
+      <div class="footer-seccion">
+        <h4>Contacto</h4>
+        <ul>
+          <li class="ins">
+            <a href="https://www.instagram.com/angelpj007/" target="_blank">
+              <img src="media/instagram.png" width="20px"> Instagram
+            </a>
+          </li>
+          <li id="numberPhone1">📞809-575-3854
+            <span class="copy-msg" style="display: none; color: #000000; margin-left: 10px;"></span>
+          </li>
+          <li id="correo">✉️ ejemplo@gmail.com
+            <span class="copy-msg" style="display: none; color: #000000; margin-left: 10px;"></span>
+          </li>
+          <li class="ins">
+            <a href="https://maps.app.goo.gl/syGxfdKwZaqkD4sG6" target="_blank">
+              📍Eje: Ubication
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-seccion">
+        <h4>Horario</h4>
+        <ul>
+          <li>Lunes a Viernes:</li>
+          <li><strong>Abiertos de 8:00 AM a 7:00 PM para servirles siempre.</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; Pet Shop. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+
+  </script>
+
+  <script src="js/categoria.js"></script>
+
+</body>
+
+</html>

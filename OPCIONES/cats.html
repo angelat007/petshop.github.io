@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="styles icon" href="../media/PetLogoBlanco.webp">
+  <link rel="stylesheet" href="../css/style.css">
+  <title>Pet Shop - Gatos</title>
+  <style>
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+    
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .product-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    
+    .product-info {
+      padding: 15px;
+    }
+    
+    .product-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #333;
+    }
+    
+    .product-description {
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+    
+    .product-price {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #eb8e00;
+      margin-bottom: 12px;
+    }
+    
+    .product-btn {
+      background: #eb8e00;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 600;
+      width: 100%;
+      transition: background 0.3s ease;
+    }
+    
+    .product-btn:hover {
+      background: #cc7600;
+    }
+    
+    .back-nav {
+      text-align: center;
+      margin: 20px 0;
+    }
+    
+    .back-btn {
+      background: #ffc85c;
+      color: #000;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+    
+    .back-btn:hover {
+      background: #eb8e00;
+      color: white;
+    }
+    
+    .page-title {
+      text-align: center;
+      margin: 30px 0;
+      font-size: 2.5rem;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-content">
+      <a href="../index.html"> <img class="logox" src="../media/PetLogo.webp" alt="Pet Shop" /></a>
+    </div>
+    <img class="collar" src="../media/collar.png" />
+  </header>
+
+  <nav>
+    <a href="../categoria.html">Ver Todo</a>
+    <a href="oferts.html">Ofertas</a>
+    <a href="dogs.html">Perros</a>
+    <a href="cats.html" class="active">Gatos</a>
+    <a href="aves.html">Aves</a>
+    <a href="fish.html">Peces</a>
+  </nav>
+
+  <div class="back-nav">
+    <a href="../categoria.html" class="back-btn">← Volver a Categorías</a>
+  </div>
+
+  <h1 class="page-title">🐱 GATOS</h1>
+
+  <section class="products-grid">
+    
+    <div class="product-card">
+      <img src="../media/cat-food.jpg" alt="Comida para gatos" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Alimento Premium Gatos</h3>
+        <p class="product-description">Comida balanceada con salmón para gatos adultos</p>
+        <div class="product-price">$42.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/cat-litter.jpg" alt="Arena para gatos" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Arena Absorbente</h3>
+        <p class="product-description">Arena de bentonita ultra absorbente sin polvo</p>
+        <div class="product-price">$18.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/cat-toy.jpg" alt="Juguete para gatos" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Ratón de Juguete</h3>
+        <p class="product-description">Ratón con hierba gatera para estimular el juego</p>
+        <div class="product-price">$12.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/cat-scratching-post.jpg" alt="Rascador para gatos" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Rascador Torre</h3>
+        <p class="product-description">Torre rascadora de sisal con plataformas de descanso</p>
+        <div class="product-price">$85.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/cat-carrier.jpg" alt="Transportadora para gatos" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Transportadora</h3>
+        <p class="product-description">Transportadora segura y ventilada para viajes</p>
+        <div class="product-price">$55.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="../media/cat-treats.jpg" alt="Snacks para gatos" class="product-image" onerror="this.style.background='#ffc85c'; this.alt='Imagen no disponible'">
+      <div class="product-info">
+        <h3 class="product-title">Snacks de Pollo</h3>
+        <p class="product-description">Premios naturales de pollo deshidratado</p>
+        <div class="product-price">$14.00</div>
+        <button class="product-btn" onclick="alert('Producto agregado al carrito')">Comprar Ahora</button>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-seccion">
+        <h3>Pet Shop - Gatos</h3>
+        <p>Todo lo que tu gato necesita para ser feliz</p>
+      </div>
+      <div class="footer-seccion">
+        <h4>Contacto</h4>
+        <ul>
+          <li class="ins">
+            <a href="https://www.instagram.com/angelpj007/" target="_blank">
+              <img src="../media/instagram.png" width="20px"> Instagram
+            </a>
+          </li>
+          <li>📞809-575-3854</li>
+          <li>✉️ ejemplo@gmail.com</li>
+          <li class="ins">
+            <a href="https://maps.app.goo.gl/syGxfdKwZaqkD4sG6" target="_blank">
+              📍Eje: Ubication
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-seccion">
+        <h4>Horario</h4>
+        <ul>
+          <li>Lunes a Viernes:</li>
+          <li><strong>Abiertos de 8:00 AM a 7:00 PM para servirles siempre.</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; Pet Shop. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
